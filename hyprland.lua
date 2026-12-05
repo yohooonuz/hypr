@@ -2,7 +2,7 @@
 -- package.path = config_dirs .. "/?.lua" .. package.path
 
 require("configs.displays")
-require("configs.progsNkeybinds")
+require("configs.progs_binds")
 require("configs.autostart")
 require("configs.env_var")
 require("configs.visuals")
